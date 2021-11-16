@@ -1,4 +1,4 @@
-[[Pages|/pages]] > [[Fly|fly]]
+[[Pages|/pages]] > [[Fly|Fly]]
 # Fly  
 [Play a fun animation](https://sharpestshark.github.io/fly)
 
